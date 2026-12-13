@@ -16,6 +16,27 @@
 <div id="game-stage" class="hidden"><div class="game-layout"><div><div id="board" class="chessboard" aria-label="Interactive chessboard"></div><div class="row" style="margin-top:14px"><span class="pill" id="turn-label">White to move</span><button class="btn outline small" id="reset-board">↻ Reset Board</button><button class="btn outline small" id="undo-board">↶ Undo</button></div><p class="subtle" id="board-note">Select a piece to see legal moves.</p></div><div class="card"><div class="eyebrow">YOUR MATCH</div><h2 id="game-mode-name">Demo Game</h2><p id="game-opponent">Move pieces on the board to try the interface.</p><div class="notice" id="game-notice">This is a prototype. Online games and computer AI are not connected.</div><button class="btn outline" id="change-mode" style="margin-top:20px">← Choose Another Mode</button></div></div></div></section>
 <section id="learn" class="view hidden"><div class="eyebrow">CHESS ACADEMY</div><h2 style="margin:8px 0">Learn chess from zero.</h2><p>No experience? No problem. Follow simple lessons with visual examples and practice what you learn.</p><div id="lesson-list" class="lesson-grid"></div><div class="card lesson-detail"><div><div class="eyebrow" id="lesson-number">LESSON 01</div><h2 id="lesson-title" style="margin:10px 0">Meet the Board</h2><p id="lesson-text"></p><div class="row"><button class="btn" id="next-lesson">Next Lesson →</button><button class="btn outline" id="prev-lesson">← Previous</button></div></div><div id="lesson-board" class="lesson-visual" aria-label="Chess lesson illustration"></div></div></section>
 <section id="profile" class="view hidden"><div class="eyebrow">PLAYER DASHBOARD</div><h2 style="margin:8px 0 25px">Your Player Profile</h2><div class="card"><div class="profile-top"><div class="avatar">♚</div><div><h3 id="profile-name" style="margin:0">Knight</h3><p style="margin:3px 0">Ready for your next victory</p><span class="pill">Beginner Player</span></div></div><div style="border-top:1px solid var(--line);margin:24px 0"></div><div class="stats"><div class="stat"><b class="my-id">CN-1042</b><span>Player ID</span></div><div class="stat"><b class="my-score">—</b><span>Online Score</span></div><div class="stat"><b id="profile-matches">—</b><span>Matches</span></div></div><div class="stats" style="margin-top:16px"><div class="stat"><b id="profile-wins">—</b><span>Wins</span></div><div class="stat"><b id="profile-losses">—</b><span>Losses</span></div><div class="stat"><b id="profile-draws">—</b><span>Draws</span></div><div class="stat"><b id="profile-rate">—</b><span>Win Rate</span></div></div><p id="stats-note" class="subtle">Loading online results…</p></div><div class="card" style="margin-top:18px"><h3>Match History</h3><div id="match-history"></div></div><div class="card" style="margin-top:18px"><h3>Learning Journey</h3><p>33 lessons covering chess rules and tactics.</p><button class="btn" data-page="learn">Continue Learning →</button></div></section>
+<section id="faq" class="card" style="max-width:1100px;margin:30px auto;">
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>What is ChessNest?</h3>
+  <p>ChessNest is a free online platform for learning and playing chess.</p>
+
+  <h3>Is ChessNest free?</h3>
+  <p>Yes, all current ChessNest features are free.</p>
+
+  <h3>Can beginners learn chess on ChessNest?</h3>
+  <p>Yes, ChessNest offers 33 lessons with visual examples and practice exercises.</p>
+
+  <h3>Can I play chess against the computer?</h3>
+  <p>Yes, you can choose Easy, Medium or Hard difficulty.</p>
+
+  <h3>Can I play chess online with friends?</h3>
+  <p>Yes, create an online match and share your Match ID with a friend.</p>
+
+  <h3>Can I track my chess performance?</h3>
+  <p>Yes, your player profile displays online match results, scores and win rate.</p>
+</section>
 </main><footer class="footer">♞ ChessNest · Learn. Play. Rise. · Online chess</footer>
   <script>
   window.va = window.va || function () {
